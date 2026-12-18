@@ -1,0 +1,19 @@
+👤 Tú: ¿Cómo está el clima en Juriquilla para entregar el pedido P-202 y qué dice la documentación sobre pausar un agente para pedir aprobación humana?
+🔧 Herramienta llamada: clima_entrega({"zona": "Juriquilla"})
+   ↳ {"zona": "Juriquilla", "temperatura_c": 19.0, "llueve_ahora": false, "prob_lluvia_max_6h": 0, "fuente": "open-meteo.com"}
+🔧 Herramienta llamada: buscar_documentacion({"consulta": "pausar agente aprobación humana"})
+   ↳ {"fuente": "https://docs.langchain.com/mcp", "texto": "Title: Pause for human approval\nLink: https://docs.langchain.com/oss/python/deepagents/permissions#pause-for-human-approval\nPage: oss/python/deepagents/permissions\nContent: ## Pause for human approval\n\n<Note>\n  The `\"interrupt\"` mode req…
+🤖 Agente: El clima en Juriquilla es favorable: la temperatura es de 19°C, no llueve actualmente y la probabilidad de lluvia en las próximas 6 horas es del 0%.
+
+Sobre la documentación, para pausar un agente y solicitar aprobación humana, se utiliza el modo `"interrupt"` en los permisos del agente (requiere `deepagents>=0.6.8` y un `checkpointer`). Esto permite que, al intentar ejecutar una acción restringida, el agente se detenga para que un revisor pueda aprobar, editar o rechazar la operación.
+
+👤 Tú: Recuerda que prefiero respuestas cortas y en español.
+🔧 Herramienta llamada: recordar_dato_del_usuario({"clave": "preferencia_respuesta", "valor": "respuestas cortas y en español"})
+   ↳ {"guardado": "preferencia_respuesta"}
+🤖 Agente: Entendido, recordaré responder de forma corta y en español.
+
+👤 Tú: En otra conversación: ¿qué recuerdas de mí?
+🔧 Herramienta llamada: consultar_datos_del_usuario({})
+   ↳ {"preferencia_respuesta": "respuestas cortas y en español"}
+🤖 Agente: Recuerdo que prefieres respuestas cortas y en español.
+

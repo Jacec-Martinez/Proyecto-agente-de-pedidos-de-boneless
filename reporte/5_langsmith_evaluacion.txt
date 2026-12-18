@@ -1,0 +1,6 @@
+experimento antes en dataset proyecto-4-4-casos: antes: 9/11 casos con score 1
+experimento despues en dataset proyecto-4-4-casos: despues: 9/11 casos con score 1
+experimento antes en dataset proyecto-4-4-casos: antes: 9/11 casos con score 1
+experimento despues en dataset proyecto-4-4-casos: despues: 8/11 casos con score 1
+experimento antes en dataset proyecto-4-4-casos: antes: 9/11 casos con score 1
+experimento despues en dataset proyecto-4-4-casos: despues: 9/11 casos con score 1

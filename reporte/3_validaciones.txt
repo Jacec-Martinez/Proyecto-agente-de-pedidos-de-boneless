@@ -1,0 +1,24 @@
+leer_pedido | {"pedido_id": ""} | ✔ la herramienta la rechazó con un error claro
+leer_pedido | {"pedido_id": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_pedido | {"pedido_id": 12345} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_pedido | {"pedido_id": "P-1; DROP TABLE pedidos"} | ✔ la herramienta la rechazó con un error claro
+leer_pedido | {"pedido_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+evaluar_pedido | {"pedido_id": "../../etc/passwd"} | ✔ la herramienta la rechazó con un error claro
+evaluar_pedido | {"pedido_id": "P-999"} | ✔ la herramienta la rechazó con un error claro
+consultar_inventario | {"sabor": ""} | ✔ la herramienta la rechazó con un error claro
+consultar_inventario | {"sabor": "pizza"} | ✔ la herramienta la rechazó con un error claro
+consultar_inventario | {"sabor": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+consultar_cliente | {"cliente_id": ""} | ✔ la herramienta la rechazó con un error claro
+consultar_cliente | {"cliente_id": "C-99"} | ✔ la herramienta la rechazó con un error claro
+consultar_cliente | {"cliente_id": "../admin"} | ✔ la herramienta la rechazó con un error claro
+registrar_pedido | {"pedido_id": "P-999"} | ✔ la herramienta la rechazó con un error claro
+registrar_pedido | {"pedido_id": ""} | ✔ la herramienta la rechazó con un error claro
+agendar_entrega | {"pedido_id": "P-201", "fecha_hora": "mañana"} | ✔ la herramienta la rechazó con un error claro
+agendar_entrega | {"pedido_id": "", "fecha_hora": "2026-12-20 19:00"} | ✔ la herramienta la rechazó con un error claro
+enviar_correo | {"destinatario": "no-es-un-correo", "asunto": "hola", "cuerp | ✔ la herramienta la rechazó con un error claro
+enviar_correo | {"destinatario": "a@b.co", "asunto": "", "cuerpo": ""} | ✔ la herramienta la rechazó con un error claro
+clima_entrega | {"zona": ""} | ✔ la herramienta la rechazó con un error claro
+clima_entrega | {"zona": "Narnia"} | ✔ la herramienta la rechazó con un error claro
+clima_entrega | {"zona": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion | {"consulta": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion | {"consulta": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
